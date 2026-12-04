@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Penguin pilot climbing into the sky">
+  <defs>
+    <clipPath id="tile"><rect x="2" y="2" width="96" height="96" rx="22"/></clipPath>
+  </defs>
+  <rect x="2" y="2" width="96" height="96" rx="22" fill="#f97316"/>
+  <g clip-path="url(#tile)" stroke-linejoin="round">
+    <!-- contrails -->
+    <path d="M23 63 C15 71 10 80 9 96" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M27 69 C23 76 21 84 21 98" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+    <g transform="rotate(-25 50 50)">
+      <!-- scarf -->
+      <path d="M45 45 C38 42 33 46 27 41 L28.5 45.5 C34 49 39 47 45 48.5 Z" fill="#ffffff" stroke="#0a0a0a" stroke-width="1.4"/>
+      <!-- penguin -->
+      <circle cx="50" cy="40" r="8" fill="#0a0a0a"/>
+      <ellipse cx="53" cy="41.5" rx="4.8" ry="5.2" fill="#ffffff"/>
+      <path d="M43 37.5 L53 38.5" stroke="#f97316" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="54.5" cy="38.6" r="2.6" fill="#ffffff" stroke="#f97316" stroke-width="1.6"/>
+      <circle cx="54.9" cy="38.9" r="1.1" fill="#0a0a0a"/>
+      <path d="M57.5 41 L62 42.3 L57.5 43.7 Z" fill="#f97316" stroke="#0a0a0a" stroke-width="1"/>
+      <!-- tail and fuselage -->
+      <path d="M20 52 L16 34 L24 34 L34 47 Z" fill="#0a0a0a"/>
+      <path d="M20 52 Q20 46 28 46 L66 46 Q80 46 82 52 Q80 58 66 58 L30 58 Q20 57 20 52 Z" fill="#0a0a0a"/>
+      <path d="M30 52 H74" stroke="#f97316" stroke-width="2" stroke-linecap="round"/>
+      <!-- wing -->
+      <path d="M40 54 L64 54 L58 66 Q52 68 46 66 Z" fill="#ffffff" stroke="#0a0a0a" stroke-width="2"/>
+      <!-- propeller -->
+      <ellipse cx="85" cy="52" rx="1.6" ry="10" fill="#ffffff" opacity="0.7"/>
+      <circle cx="82.5" cy="52" r="2.6" fill="#ffffff" stroke="#0a0a0a" stroke-width="1.2"/>
+    </g>
+  </g>
+</svg>
