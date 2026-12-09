@@ -19,14 +19,14 @@ Shared styles live in `assets/style.css` (a black, white, and orange palette tha
 
 ## App Store Connect URLs
 
-Once Pages is enabled:
+The site is served at the custom domain `flyingpenguin.dev`, set by the `CNAME` file (`serverfarm3r.github.io` redirects there). Use these URLs:
 
 | App | Privacy Policy URL | Support URL | Marketing URL |
 |---|---|---|---|
-| AlignerMate | `https://serverfarm3r.github.io/privacy/#alignermate` | `https://serverfarm3r.github.io/support/#alignermate` | `https://serverfarm3r.github.io/apps/alignermate/` |
-| 45 Collector | `https://serverfarm3r.github.io/privacy/#45-collector` | `https://serverfarm3r.github.io/support/#45-collector` | `https://serverfarm3r.github.io/apps/45-collector/` |
-| Moatkeeper | `https://serverfarm3r.github.io/privacy/#moatkeeper` | `https://serverfarm3r.github.io/support/#moatkeeper` | `https://serverfarm3r.github.io/apps/moatkeeper/` |
-| Wingtrip | `https://serverfarm3r.github.io/privacy/#wingtrip` | `https://serverfarm3r.github.io/support/#wingtrip` | `https://serverfarm3r.github.io/apps/wingtrip/` |
+| AlignerMate | `https://flyingpenguin.dev/privacy/#alignermate` | `https://flyingpenguin.dev/support/#alignermate` | `https://flyingpenguin.dev/apps/alignermate/` |
+| 45 Collector | `https://flyingpenguin.dev/privacy/#45-collector` | `https://flyingpenguin.dev/support/#45-collector` | `https://flyingpenguin.dev/apps/45-collector/` |
+| Moatkeeper | `https://flyingpenguin.dev/privacy/#moatkeeper` | `https://flyingpenguin.dev/support/#moatkeeper` | `https://flyingpenguin.dev/apps/moatkeeper/` |
+| Wingtrip | `https://flyingpenguin.dev/privacy/#wingtrip` | `https://flyingpenguin.dev/support/#wingtrip` | `https://flyingpenguin.dev/apps/wingtrip/` |
 
 App icons in `assets/apps/` are 256 px copies of each app's 1024 px `AppIcon`. When an app goes live, swap its "Coming soon" badge for an App Store link.
 
