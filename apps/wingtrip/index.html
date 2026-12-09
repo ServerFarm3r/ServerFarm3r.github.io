@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wingtrip · Flying Penguin Development</title>
+  <meta name="description" content="Wingtrip: door-to-door trip planning for general aviation pilots, with drive times, wind-corrected flight times and fuel stops.">
+  <link rel="icon" href="/assets/penguin.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/penguin.svg" alt="" width="32" height="32">
+        <span>Flying Penguin Development</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/#apps" aria-current="page">Apps</a></li>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero app-hero">
+      <div class="container">
+        <img class="app-icon app-icon-large" src="/assets/apps/wingtrip.png" alt="Wingtrip app icon" width="128" height="128">
+        <h1>Wingtrip</h1>
+        <p class="lede">Door-to-door trip planning for general aviation pilots.</p>
+        <p><span class="badge">Coming soon to the App Store</span></p>
+      </div>
+    </section>
+
+    <div class="container app-intro">
+      <p class="lede">How long will the trip really take? Wingtrip adds up the whole journey: the drive to the airport, the flight with real winds, fuel stops along the way, and the drive at the other end.</p>
+    </div>
+
+    <section class="container features" aria-label="Features">
+      <div class="card">
+        <h3>Total trip time</h3>
+        <p>Start and end at an airport, an address or coordinates. Wingtrip includes the drive to and from the airport at each end, so the time you see is door to door.</p>
+      </div>
+      <div class="card">
+        <h3>Wind-corrected legs</h3>
+        <p>Flight times use forecast winds, falling back to historical winds when a forecast isn't available. Any leg that uses estimated winds is clearly flagged.</p>
+      </div>
+      <div class="card">
+        <h3>Fuel stops</h3>
+        <p>Wingtrip suggests fuel stops based on your aircraft's range and weighs fuel prices, so you can pick the stop that makes sense.</p>
+      </div>
+      <div class="card">
+        <h3>Arrive by or depart by</h3>
+        <p>Plan forward from a departure time, or work backward from when you need to arrive.</p>
+      </div>
+      <div class="card">
+        <h3>Airport search</h3>
+        <p>Find airports near a place, filtered by distance and minimum runway length, and see them on a map.</p>
+      </div>
+      <div class="card">
+        <h3>Aircraft profiles</h3>
+        <p>Save your aircraft once, starting from a common type, with its performance, climb and descent, fuel type and reserve. Wingtrip fills it in for every trip.</p>
+      </div>
+    </section>
+
+    <div class="container app-intro">
+      <p class="meta">Wingtrip is a planning aid, not a source of official flight information. Always check official weather, NOTAMs and charts, and complete a proper preflight briefing before you fly.</p>
+      <div class="actions actions-left">
+        <a class="button" href="/support/#wingtrip">Wingtrip support</a>
+        <a class="button button-outline" href="/privacy/#wingtrip">Wingtrip privacy</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-year>2026</span> Flying Penguin Development</p>
+      <ul class="nav-list">
+        <li><a href="/support/">Support</a></li>
+        <li><a href="/privacy/">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script>document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });</script>
+</body>
+</html>

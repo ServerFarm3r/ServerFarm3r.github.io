@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moatkeeper · Flying Penguin Development</title>
+  <meta name="description" content="Moatkeeper: manage your OPNsense firewalls from iPhone and iPad. Dashboard, firewall rules, aliases, live logs, DHCP leases, services and firmware updates.">
+  <link rel="icon" href="/assets/penguin.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/penguin.svg" alt="" width="32" height="32">
+        <span>Flying Penguin Development</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/#apps" aria-current="page">Apps</a></li>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero app-hero">
+      <div class="container">
+        <img class="app-icon app-icon-large" src="/assets/apps/moatkeeper.png" alt="Moatkeeper app icon" width="128" height="128">
+        <h1>Moatkeeper</h1>
+        <p class="lede">Manage your OPNsense firewalls from iPhone and iPad.</p>
+        <p><span class="badge">Coming soon to the App Store</span></p>
+      </div>
+    </section>
+
+    <div class="container app-intro">
+      <p class="lede">Check on your firewall, flip a rule, or install an update from the couch. Moatkeeper talks directly to your OPNsense firewalls over their own API, using the same sign-in and permissions as the web interface.</p>
+    </div>
+
+    <section class="container features" aria-label="Features">
+      <div class="card">
+        <h3>Dashboard at a glance</h3>
+        <p>Host name, version, uptime, load, memory, disks, temperatures, gateway status and live interface throughput, for one firewall or several.</p>
+      </div>
+      <div class="card">
+        <h3>Firewall rules and aliases</h3>
+        <p>Browse rules by interface, enable or disable them with lock-out protection, and manage aliases, including adding and removing addresses.</p>
+      </div>
+      <div class="card">
+        <h3>Live firewall log</h3>
+        <p>Watch traffic hit your rules in real time, with filters to find what you're looking for.</p>
+      </div>
+      <div class="card">
+        <h3>Network</h3>
+        <p>Interfaces with their addresses, DHCP leases from Dnsmasq, Kea and ISC in one list, and ARP and NDP tables.</p>
+      </div>
+      <div class="card">
+        <h3>System</h3>
+        <p>Check for and install firmware updates with a live log and changelog, start, stop or restart services, and reboot or power off.</p>
+      </div>
+      <div class="card">
+        <h3>Safe by design</h3>
+        <p>Your normal OPNsense sign-in, including two-factor codes. Certificates are pinned on first use, rule changes are staged with automatic rollback where OPNsense supports it, and every destructive action asks first.</p>
+      </div>
+    </section>
+
+    <div class="container app-intro">
+      <p class="meta">Requires iOS 26 and OPNsense 26.1 or newer. OPNsense is a registered trademark of Deciso B.V. Moatkeeper is an independent app and isn't affiliated with or endorsed by Deciso.</p>
+      <div class="actions actions-left">
+        <a class="button" href="/support/#moatkeeper">Moatkeeper support</a>
+        <a class="button button-outline" href="/privacy/#moatkeeper">Moatkeeper privacy</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-year>2026</span> Flying Penguin Development</p>
+      <ul class="nav-list">
+        <li><a href="/support/">Support</a></li>
+        <li><a href="/privacy/">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script>document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });</script>
+</body>
+</html>
